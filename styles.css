@@ -1,0 +1,10 @@
+body {
+  background-color: cyan;
+}
+h1 {
+  text-align: center;
+  background-color: azure;
+}
+li {
+  padding: 0.5rem;
+}
